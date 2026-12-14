@@ -6,6 +6,9 @@ permalink: /talks.html
 
 # Talks
 
+- Teplitzky, S., Pourret, O., Waszek, L., Lefebvre, A., Magee, C., Hearing, T. W., Lai, L. S.-H.,
+Thomas, C., Vaucher, R., Irawan, D., & Wieczorek, M. (2026, December 10). Rise of diamond open access journals in earth sciences: Building community governance and infrastructure beyond access. Poster presented at AGU Fall Meeting 2026, San Francisco, CA. https://doi.org/10.22541/essoar.15013945/v1 <br>
+- Teplitzky, S., Mark, H., Rowe, C., Funning, G., Rychert, C., Calvelage, C., & Shams, R. (2026, December 7). Breaking barriers: The growth, evolution, and impact of seismica as a diamond open access leader. Poster presented at AGU Fall Meeting 2026, San Francisco, CA. https://doi.org/10.22541/essoar.15013934/v1 <br>
 - Teplitzky, Samantha. (2026, September 22). Research Data Management: Conducting Responsible, Reproducible Research. Yale Global Health Emerging Scholars invited talk, (online)<br>
 - Teplitzky, Samantha, & Sackmann, A. (2026, April 23). More Than Just Storage: Support for Open Scholarship through Campus Collaborations. UC Open Summit 2026, UC Berkeley. https://ucospo.net/events/uc-open-2026<br>
 - Teplitzky, Samantha. (2025, November 4). Open Science in Practice: Software Sharing and Citation in Earth Science and Astronomy Journals. Library and Information Services in Astronomy (LISA) 2025, Santiago, Chile. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17749667.svg)](https://doi.org/10.5281/zenodo.17749667)<br>
@@ -26,7 +29,7 @@ permalink: /talks.html
 - Teplitzky, S., Tolliver, R., Tschirhart, L. (2021, October 22) Open Educational Resources in the Geosciences: Guidelines and Criteria. GSIS Annual Meeting (Virtual).<br> 
 - Teplitzky, S., & Tranfield, W. (2021, July 27–August 3). Introduction to open and reproducible practices in Earth Sciences. Case studies in the Earth Sciences: Current approaches to publishing, data and computation. Force 11 Scholarly Communication Institute (FSCI), Virtual
 - Teplitzky, S., Vollmer, T., Lair, S., Narock, T. & Gonder, J. (2021, April). Open access investment at the local level: Sharing diverse tactics to improve access and affordability. Presented at ACRL 2021 (Virtual).<br>
-- Teplitzky, S. (2021, January 13). Virtual Online Library Tutorials (vOLT), an outreach project with Jupyterbook. Presented at Science Librarianship in the time of COVID (Virtual).<br>
+- Teplitzky, S. (2021, January 13). Virtual Online Library Tutorials (VOLT), an outreach project with Jupyterbook. Presented at Science Librarianship in the time of COVID (Virtual).<br>
 - Teplitzky, S. (2020, October 30). GeoScience Information Society Annual Meeting, Professional Issues Roundtable.<br>
 - Teplitzky, S., Powell, S., & Sackmann, A. (2019, December 13). Open Science and Data Management: Introducing Graduate Students to Research Workflows in a Local Context. Poster presented at AGU 2019 Fall Meeting. San Francisco, CA.<br>
 - Teplitzky, Samantha. (2019, November 1). Introducing Graduate Students to Open Research Workflows. Lightning talk presented at Berkeley-Stanford Science Librarians’ Meeting, Berkeley, CA.<br>
